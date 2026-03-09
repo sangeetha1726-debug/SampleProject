@@ -1,0 +1,597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+      <rd:DataSourceID>e45e8225-2fa5-4471-af89-fe5a89eca43f</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Rectangle Name="Rectangle1">
+            <ReportItems>
+              <Textbox Name="Textbox1">
+                <CanGrow>true</CanGrow>
+                <KeepTogether>true</KeepTogether>
+                <Paragraphs>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>specific compliance requirements</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontSize>16pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Center</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value />
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontSize>16pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>These specific compliance requirements serve as an addendum to the purchase order (the “Contract”) by and between East Point Energy, LLC (“Company”) and </Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>=Fields!Vendor_Name.Value</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value> (“Contractor”). 
+ 
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>1	GENERAL OBLIGATIONS</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+1.1	Contractor's obligations set out in these specific compliance requirements (the “SCR”) shall be without any prejudice to and shall not be construed to limit Contractor's duty to comply with applicable laws and regulations as set out in the Contract. 
+1.2	Contractor shall promptly report to Company any act or omission which may reasonably be regarded as a breach of the obligations set out in the SCR in its performance of the Contract. In such event, Contractor shall give Company access to all documents which in Company's reasonable opinion may be relevant to determine whether such a breach has occurred, save for documents subject to legal privilege or which Contractor is prohibited from disclosing pursuant to decision made by a public authority. 
+1.3	Contractor shall require that 
+a)	any subcontractor with whom Contractor enters or has entered into an agreement for supply or performance of any part of work under the Contract agree to and comply with contractual provisions at least as stringent as the provisions contained in the SCR, and that
+b)	such subcontractor referred to in letter a) above ensure that its contractors and subcontractors, insofar as involved in performance of the Contract, agree to and comply with contractual provisions consistent with the provisions contained in the SCR. 
+1.4	Contractor shall implement policies and procedures which are adequate to enable it to comply with the obligations set out in the SCR.
+1.5	Company shall, subject to prior reasonable notice to Contractor, have the right to conduct audits of Contractor in order to verify that Contractor complies with the obligations set out in the SCR in its performance of the Contract. Upon Company's request, Contractor shall facilitate and assist Company in such audits, including granting timely access to documentation (pursuant to section 1.2) and its premises and shall use best efforts to ensure Company's access to documentation and the premises of Contractor's subcontractors insofar as involved in performance of the Contract.
+1.6	Contractor shall upon Company's request provide a written statement to Company confirming that it complies and has complied with all obligations set out in the SCR in its performance of the Contract.
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value />
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>2	ANTI-CORRUPTION</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+2.1	Contractor represents and warrants that Contractor and its officers, directors, employees, agents, representatives and, to the best of its knowledge and beliefs, any subcontractors and their contractors and subcontractors, directly or indirectly involved in performance of the Contract, have not and will not:
+(a) offer, promise, pay, give, or authorize any financial or other advantage, or anything else of value, to any other person, entity or organization, with the intent to exert improper influence over the recipient, induce the recipient to violate his or her duties, secure an improper advantage, or improperly reward the recipient for past conduct; 
+(b), offer, promise, pay, give, authorize, request or receive an improper advantage, or accept an offer thereof, in connection with a position, office or assignment; or 
+(c) request, receive or accept, for the benefit of itself or anyone else, any financial or other advantage, or anything else of value, as an inducement or a reward for violating a duty of loyalty to Company or Contractor, or improperly performing a function that relates in any way to the Contract or to Company.
+Contractor shall promptly report to Company any requests or solicitations for improper advantages as mentioned in this section 2.1.
+Without prejudice to any other rights or remedies which Company may have, any breach of this section 2.1 shall be a breach which entitles Company to serve a notice of termination for breach by Contractor in accordance with the relevant provisions of the Contract.
+2.2	All financial settlements, invoices and reports rendered to Company shall reflect properly the facts of all activities and transactions handled for the account of Company and may be relied upon as being complete and accurate by Company or its representatives for whatever purpose.</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value xml:space="preserve">
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>3	SANCTIONS AND EXPORT CONTROLS</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+3.1	Contractor represents and warrants that it will comply with all applicable Sanctions and Export Control Laws in its performance of the Contract, including, but not limited to, by obtaining all required government licenses for the export, re-export, import or transfer of items (goods, technology or software/source code) pursuant to this Contract.  
+3.2	Contractor represents and warrants that neither
+a)	the Contractor;
+b)	any of the members of its board of directors, or any of its officers;
+c)	any individual, government, company, organisation or other entity that directly or indirectly owns 50% or more of, or in any other way controls, Contractor; nor
+d)	to Contractor’s best knowledge and belief, any of its subcontractors or their contractors and subcontractors insofar as involved in performance of the Contract (or any individual, government, company, organisation or other entity that directly or indirectly owns 50% or more of, or in any other way controls, such subcontractors or their contractors and subcontractors); is listed on a Sanctions List.
+Contractor shall immediately take necessary steps to ascertain if it has breached any of the representations and warranties in this section 3.2 as at the time of entry into the Contract or during the performance of the Contract and, in the event of such a breach, promptly notify Company in writing of such breach. 
+3.3	Without prejudice to other rights or remedies which Company may have, any breach of section 3.1 and/or 3.2 shall be a breach which entitles Company to serve a notice of termination for breach by Contractor in accordance with the relevant provision of the Contract, and to issue instructions to Contractor, that Contractor shall be required to act pursuant to, in order to ensure compliance with Sanctions and Export Control Laws. 
+3.4	Contractor shall provide Company with information on Export Controlled Items, including export control jurisdiction and classification of Export Controlled Items and copies of any export/import licenses and any information supporting applicable exceptions to licensing requirements, related to items furnished or activities undertaken pursuant to the Contract.
+3.5	Nothing in the Contract requires any Party to take any action or refrain from taking any action, where doing so could result in adverse consequences for it as a result of applicable Sanctions or Export Control Laws.
+3.6	For the purpose of this section 3, the following definitions shall apply: "Sanctions" means any laws, regulations, orders, directives, designations, licenses, decisions or restrictive measures adopted, maintained or enforced by the United Nations, European Union, the United Kingdom or the United States of America directed at prohibiting or restricting dealings with certain countries, territories, governments, individuals, groups, companies, vessels, aircraft, organisations or other entities. "Export Control Laws" means any laws, regulations, orders, directives, designations, licenses, decisions or restrictive measures relating to export control, import, and anti-boycott imposed by the United States or any other country with jurisdiction over any activities conducted pursuant to this Contract. “Export Controlled Items” means any goods, software, technical data, or technology identified by the U.S. government or any applicable governmental entity as a military, dual-use item or an item controlled by nuclear regulatory authorities or in any way restricted from export, re-export, transfer or release to certain governments, legal entities, or individuals and/or to certain destinations. "Sanctions List" means any list of individuals, groups, companies, vessels, aircraft, organizations or other entities adopted, maintained or enforced under any Sanctions or Export Controls Laws (including, without limitation, the United States List of Specially Designated Nationals and Blocked Persons, Denied Persons, Unverified, and Entity Lists, the European Union consolidated list of restricted parties, and any list of parties designated under United Nations Security Council Resolutions).</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value xml:space="preserve">
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>4	ANTI-MONEY LAUNDERING AND TERRORIST FINANCING</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+Contractor represents and warrants that Contractor and its owners, affiliates, officers, directors, employees, agents, representatives, and, to the best of its knowledge and beliefs, any subcontractors and their contractors and subcontractors insofar as involved in performance of the Contract: 
+a)	have conducted and will conduct all activities in compliance with all applicable anti-money laundering laws and regulations;
+b)	have not and will not conceal or disguise the origin, source, location, disposition, movement or ownership of property knowing that such property is the proceeds of crime; and
+c)	have not and will not engage in transactions with, or provide resources or support to, individuals or organizations associated with terrorism. 
+Without prejudice to any other rights or remedies which the Company may have, any breach of section 4 b) and c) shall be a breach which entitles Company to serve a notice of termination for breach by Contractor in accordance with the relevant provisions of the Contract.
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>5	COMPLYING WITH TAX LAWS AND PREVENTING THE FACILITATION OF TAX EVASION</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+Contractor represents and warrants that Contractor and its owners, affiliates, officers, directors, employees, agents, representatives, and, to the best of its knowledge and beliefs, any subcontractors and their contractors and subcontractors insofar as involved in performance of the Contract, have not and will not themselves, or by another, facilitate tax evasion.  
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>6	HUMAN RIGHTS</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value> 
+6.1	Contractor shall perform the Contract consistent with the United Nations Guiding Principles on Business and Human Rights (2011) (the UNGPs). To this effect, Contractor shall conduct due diligence to identify, address and, where appropriate, remedy adverse Human Rights impacts in accordance with the UNGPs. 
+6.2	Contractor shall: 
+a)	prohibit and ensure that Contractor does not employ or use any form of forced, bonded or compulsory labour, other forms of slavery or human trafficking or the Worst Forms of Child Labor (“Modern Slavery”); and take appropriate steps to ensure that there is no form of Modern Slavery employed or used within its business or its supply chains. 
+b)	ensure that no person employed or engaged by Contractor in connection with the performance of the Contract (a “Worker”) shall pay any fees of any type, including charges, costs, taxes, deposits, commission, or financial obligations (such as deposits and/or bonds) that are associated with the recruitment process, or any employment eligibility fee, regardless of the time, manner, or location of imposition or collection of the fee (“Recruitment Fees”); 
+c)	be able to demonstrate that all Recruitment Fees have been paid by Contractor and have not been paid by the Worker; and 
+d)	not retain any identity papers, travel documents, or work permits as a condition of employment. 
+Contractor shall immediately notify any instance of or ground to suspect Modern Slavery (as defined in Section 6.2.a) or Child labour within the workforce of the Contractor or its supply chain. 
+Without prejudice to any other rights or remedies which Company may have, any breach of section 6.2 a) shall be a breach which entitles Company to serve a notice of termination for breach by Contractor in accordance with the relevant provisions of this Contract.
+
+Notwithstanding any confidentiality obligation set out in the Contract, Company and Company’s Affiliates shall have the right to disclose to a third party any information and/or data received from or relating to the Contractor, to the extent necessary to comply with applicable statutory obligations to report on or respond to requests for information related to human rights in the supply chain directed towards the Company or Company’s Affiliates.
+6.3	For the purpose of this section 6, the following definitions shall apply: 
+“Child” means any person below 15 years of age or the legally prescribed minimum age for employment or the age for completion of compulsory education under applicable laws, whichever is higher. 
+"Human Rights" means all internationally recognised human rights including those set out in the Universal Declaration of Human Rights (1948), the International Covenant on Civil and Political Rights (1966) and the International Covenant on Economic, Social and Cultural Rights (1966) (collectively the International Bill of Human Rights), the International Labour Organisation (ILO) Declaration on Fundamental Principles and Rights at Work.
+“Worst Forms of Child Labor” means all forms of slavery, debt bondage, trafficking or forced labor, or recruitment or use of children for (i) sexual exploitation (including prostitution or for the production of pornography); (ii) security or military purposes; (iii) drug trafficking or other illicit activities; or (iv) other any forms of work which, by its nature or the circumstances in which it is carried out, is likely to harm the health, safety or morals of children. 
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>7	FAIR COMPETITION</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+Contractor shall in its performance of the Contract not engage in any anticompetitive business practice aimed at limiting or impairing full and open competition for products and services provided by Contractor to Company, such as price-fixing, bid-rigging, market sharing or abuse of market power.</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value xml:space="preserve">
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>8	DATA PROTECTION </Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+8.1	To the extent Contractor processes personal data on behalf of Company in its performance of the Contract, Contractor will take the role as processor and the Company will be the controller, as defined in applicable data protection laws and regulations. As processor of personal data on behalf of Company, Contractor warrants and represents compliance with applicable data protection laws and regulations, as applicable from time to time. Contractor shall not process personal data on behalf of Company without Company's written consent. Such consent may be made subject to Company’s standard information management agreement.
+8.2	To the extent Company and Contractor separately determine the purposes and means of processing of personal data, they shall each act as controllers in respect of the personal data that they process, and shall each comply with applicable data protection laws and regulations. If applicable, Company and Contractor shall enter into a controller-to-controller data transfer agreement based on the standard contractual clauses issued by the EU Commission.
+8.3	Contractor shall, where subcontractors (sub-processors) are involved in performance of the Contract, ensure that applicable data protection laws and regulations and, when applicable, the same data protection obligations as set out above, are imposed on such subcontractors.</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value xml:space="preserve">
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>9	CONTRACTOR'S CONTACT WITH THIRD PARTIES</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+In the event that Contractor is authorized to represent Company before any third party, including but not limited to any governmental entity, Contractor shall follow Company's Code of Conduct when acting as such intermediary.
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>10	VETTING AND MONITORING OF SUBCONTRACTORS (INTEGRITY DUE DILIGENCE)</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Bold</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                      <TextRun>
+                        <Value>
+Contractor shall when selecting and using subcontractors in connection with performance of the Contract:
+a)	prior to entering into a contract, conduct a risk-based vetting of all subcontractors in order to assess the risk of a subcontractor acting inconsistently with the provisions contained in the SCR. Contractor shall only select subcontractors where, in Contactor's reasonable opinion, the identified risk can be effectively mitigated; 
+b)	during the term of the Contract, take appropriate steps to monitor if its subcontractors act consistently with the provisions contained in the SCR. If Contractor becomes aware that a subcontractor is acting inconsistently with the provisions set out in the SCR (as applicable to the subcontractor pursuant to section 1 above), it shall without undue delay take all reasonable steps to ensure that such subcontractor changes any such conduct; and
+c)	appropriately document its vetting and monitoring activity in relation to subcontractors.  
+</Value>
+                        <Style>
+                          <FontStyle>Normal</FontStyle>
+                          <FontFamily>Times New Roman</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <FontWeight>Normal</FontWeight>
+                          <TextDecoration>None</TextDecoration>
+                          <Color>#000000</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                </Paragraphs>
+                <rd:DefaultName>Textbox1</rd:DefaultName>
+                <Height>18.845in</Height>
+                <Width>6.93875in</Width>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                  <PaddingLeft>2pt</PaddingLeft>
+                  <PaddingRight>2pt</PaddingRight>
+                  <PaddingTop>2pt</PaddingTop>
+                  <PaddingBottom>2pt</PaddingBottom>
+                </Style>
+              </Textbox>
+            </ReportItems>
+            <KeepTogether>true</KeepTogether>
+            <Left>0.05083in</Left>
+            <Height>18.845in</Height>
+            <Width>6.95959in</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Rectangle>
+        </ReportItems>
+        <Height>18.845in</Height>
+        <Style />
+      </Body>
+      <Width>7.03125in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="Vendor_Name">
+          <DataField>Vendor_Name</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

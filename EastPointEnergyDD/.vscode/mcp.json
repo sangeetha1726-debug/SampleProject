@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-694c10b6": {
+			"url": "https://learn.microsoft.com/api/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
